@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deejogjago.my.id/sitemap.xml
+Sitemap: https://dejogjago.my.id/sitemap.xml
